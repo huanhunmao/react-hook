@@ -9,6 +9,8 @@ import UseReducerDemo from './components/UseReducerDemo'
 import UseMemoDemo from './components/UseMemoDemo'
 import UseCallbackDemo from './components/UseCallbackDemo'
 import CustomHookUsage from './components/CustomHookUsage'
+import UseStateTrap from './components/UseStateTrap'
+import UseEffectChangeState from './components/UseEffectChangeState'
 
 
 function App() {
@@ -28,7 +30,9 @@ function App() {
           {/* <UseReducerDemo/> */}
           {/* <UseMemoDemo/> */}
           {/* <UseCallbackDemo/> */}
-          <CustomHookUsage/>
+          {flag && <CustomHookUsage/>}
+          {/* <UseStateTrap/> */}
+          {/* { flag && <UseEffectChangeState/> } */}
     </>
   )
 }
